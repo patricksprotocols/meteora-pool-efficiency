@@ -110,24 +110,34 @@ One reading per day for the five pools I have readings for on the most days.
 - SPCX / SOL jumped to about 12.8x on 12 November and fell back the next day.
   That's a single day, so I'm not reading much into it.
 - 
-### What's behind STONK / SOL's fall, 9 to 17 November 2026
+### What's behind STONK / SOL's fall, 9 to 29 November 2026
 
 ![STONK / SOL breakdown](pool_breakdown.png)
 
-The ratio is volume divided by liquidity, so it can fall because volume drops or
-because liquidity grows. I wanted to know which one happened to STONK / SOL, so
-I plotted both next to the ratio.
+The ratio is volume divided by liquidity, so it can drop because volume falls or
+because liquidity grows. I wanted to know which one it was for STONK / SOL, so I
+plotted both next to the ratio.
 
-| Measure | First | Latest | Change |
+| Measure | 9 Nov | 29 Nov | Change |
 |---|---|---|---|
-| 24h volume | \$9.43M | \$1.09M | -88.4% |
-| Liquidity | \$2.11M | \$1.88M | -10.7% |
-| Volume / liquidity | 4.48x | 0.58x | -87.1% |
+| 24h volume | \$9.43M | \$0.48M | -94.9% |
+| Liquidity | \$2.11M | \$0.87M | -58.8% |
+| Volume / liquidity | 4.48x | 0.56x | -87.6% |
 
-It was the volume. It fell by almost 90% while liquidity only moved about 11%,
-and in the opposite direction to what would explain the drop. I haven't worked
-out why the volume fell, and I haven't checked whether other pools behave the
-same way.
+Mostly it was volume. It dropped by almost 95%, with big falls on the first day
+(\$9.43M to \$2.89M) and on 22 November. Liquidity fell as well, but in a different
+way: it slid to about \$1.64M by 22 and 23 November, then halved in a single day
+to \$0.82M on 24 November. Less liquidity pushes the ratio up, so that cushioned
+the fall. If liquidity had stayed at \$2.11M, the ratio on 29 November would have
+been about 0.23x instead of 0.56x.
+
+The ratio also bounced to 1.06x on 24 November and 1.61x on 25 November. That's
+when liquidity halved, and volume went up a bit too.
+
+I don't know why liquidity halved or why volume fell, and this is only one pool.
+The 9 November volume was about three times higher than on any day after it, so
+how big the fall looks depends on where you start. From 10 November, volume fell
+by about 83%.
 
 ## What I don't know yet
 - I only have a couple of weeks of data, so nothing here is much of a proper trend.
