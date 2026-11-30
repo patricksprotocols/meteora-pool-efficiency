@@ -3,6 +3,7 @@ from pathlib import Path
 
 import matplotlib.dates as mdates
 import matplotlib.pyplot as plt
+from matplotlib.ticker import FuncFormatter
 
 from main import short_address
 from trend import HISTORY_DIR, build_timelines, load_snapshots
@@ -32,9 +33,12 @@ def plot_efficiency(timelines, addresses, out_path):
         label = f"{points[-1]['name']} ({short_address(address)})"
         ax.plot(list(days), list(days.values()), marker="o", label=label)
 
-    ax.set_title("Volume / liquidity by day (9 to 16 Nov 2026)")
+    all_days = sorted({day for a in addresses for day in daily_readings(timelines[a])})
+    ax.set_title(f"Volume / liquidity by day ({all_days[0]:%d %b} to {all_days[-1]:%d %b %Y})")
     ax.set_xlabel("Date")
-    ax.set_ylabel("Volume / liquidity (x)")
+    ax.set_ylabel("Volume / liquidity (x, log scale)")
+    ax.set_yscale("log")
+    ax.yaxis.set_major_formatter(FuncFormatter(lambda value, _: f"{value:g}"))
     ax.xaxis.set_major_formatter(mdates.DateFormatter("%d %b"))
     ax.legend(fontsize=8, loc="upper left", bbox_to_anchor=(1.02, 1))
     ax.spines[["top", "right"]].set_visible(False)

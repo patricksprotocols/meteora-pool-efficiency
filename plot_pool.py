@@ -38,6 +38,14 @@ def print_change(points):
         change = f"{(latest - first) / first * 100:+.1f}%" if first else "n/a"
         print(f"{label:<26}{first:>14,.2f}{latest:>14,.2f}{change:>10}")
 
+def print_daily(points):
+    volume = daily_readings(points, "volume")
+    liquidity = daily_readings(points, "liquidity")
+    print(f"\n{'Date':<13}{'Volume':>14}{'Liquidity':>14}{'Ratio':>8}")
+    for day in volume:
+        ratio = volume[day] / liquidity[day]
+        print(f"{day:%d %b %Y}  {volume[day]:>14,.0f}{liquidity[day]:>14,.0f}{ratio:>8.2f}")
+
 
 def plot_pool(points, name, out_path):
     fig, axes = plt.subplots(3, 1, sharex=True, figsize=(8, 8))
@@ -68,6 +76,7 @@ def main():
 
     points = timelines[address]
     print_change(points)
+    print_daily(points)
     plot_pool(points, points[-1]["name"], CHART_FILE)
     print(f"\nChart saved: {CHART_FILE.name}")
 
