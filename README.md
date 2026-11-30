@@ -139,6 +139,29 @@ The 9 November volume was about three times higher than on any day after it, so
 how big the fall looks depends on where you start. From 10 November, volume fell
 by about 83%.
 
+### What's behind SOL / USDC's jumps (HTvj...ashR), 9 to 29 November 2026
+
+![SOL / USDC breakdown](pool_breakdown_htvj.png)
+
+This pool hit about 63x on 17 November, which looked odd, so I did the same
+split I did for STONK / SOL.
+
+| Measure | 9 Nov | 17 Nov (peak) | 29 Nov |
+|---|---|---|---|
+| 24h volume | \$0.55M | \$14.25M | \$6.06M |
+| Liquidity | \$175k | \$226k | \$191k |
+| Volume / liquidity | 3.12x | 63.10x | 31.76x |
+
+It's volume again, but in a different way. Liquidity hardly moved, between about
+\$142k and \$255k, so the whole swing came from trading. Volume went from \$0.55M
+on 9 November to \$14.25M on 17 November, dropped to \$1.33M on 24 November, and
+was back at \$6.06M by 29 November.
+
+What I can't explain is the 17 November spike. \$14M of volume on about \$226k of
+liquidity is a lot, so I want to check it against Meteora's own figures before I
+trust it. I should also say that 9 November was a quiet day, which makes the rise
+look bigger. From 10 November it's up about 208%.
+
 ## What I don't know yet
 - I only have a couple of weeks of data, so nothing here is much of a proper trend.
 - I scheduled the daily fetch for 1pm Nigeria time. In practice GitHub has been

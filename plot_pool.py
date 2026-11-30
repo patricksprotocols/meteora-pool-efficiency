@@ -9,8 +9,8 @@ from main import short_address
 from plot_trends import daily_readings
 from trend import HISTORY_DIR, build_timelines, load_snapshots
 
-POOL = "zxTp...SCLX"  # short address of STONK / SOL, as printed by trend.py
-CHART_FILE = Path(__file__).parent / "pool_breakdown.png"
+POOL = "HTvj...ashR"
+CHART_FILE = Path(__file__).parent / "pool_breakdown_htvj.png"
 
 PANELS = [
     ("volume", "24h volume (USD)"),
