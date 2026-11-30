@@ -131,9 +131,10 @@ same way.
 
 ## What I don't know yet
 - I only have a couple of weeks of data, so nothing here is much of a proper trend.
-- I set the daily run for 1pm Nigeria time, but GitHub started the first one
-  around 6pm. The docs say scheduled runs can be delayed when it's busy, so I
-  can't promise a fixed time each day.
+- I scheduled the daily fetch for 1pm Nigeria time. In practice GitHub has been
+  starting it anywhere from about 8pm to just after midnight. The docs say
+  scheduled runs can be delayed when it's busy, so the snapshot time varies by a
+  few hours.
 
 ## Next
 
