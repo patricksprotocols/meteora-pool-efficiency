@@ -143,8 +143,7 @@ by about 83%.
 
 ![SOL / USDC breakdown](pool_breakdown_htvj.png)
 
-This pool hit about 63x on 17 November, which looked odd, so I did the same
-split I did for STONK / SOL.
+This pool reached about 63x on 17 November, so I ran the same split on it.
 
 | Measure | 9 Nov | 17 Nov (peak) | 29 Nov |
 |---|---|---|---|
@@ -152,15 +151,17 @@ split I did for STONK / SOL.
 | Liquidity | \$175k | \$226k | \$191k |
 | Volume / liquidity | 3.12x | 63.10x | 31.76x |
 
-It's volume again, but in a different way. Liquidity hardly moved, between about
-\$142k and \$255k, so the whole swing came from trading. Volume went from \$0.55M
-on 9 November to \$14.25M on 17 November, dropped to \$1.33M on 24 November, and
-was back at \$6.06M by 29 November.
+It was mostly volume. Liquidity moved much less: it stayed between about \$142k
+and \$255k, less than a 2x gap between its lowest and highest days, while daily
+volume went from \$0.55M to \$14.25M, about 26x. From 9 November to the peak,
+volume rose about 26 times and liquidity rose about 29%, which pulled the ratio
+down a little. The ratio itself rose about 20 times. That's different from STONK
+/ SOL, where liquidity also halved in a single day.
 
-What I can't explain is the 17 November spike. \$14M of volume on about \$226k of
-liquidity is a lot, so I want to check it against Meteora's own figures before I
-trust it. I should also say that 9 November was a quiet day, which makes the rise
-look bigger. From 10 November it's up about 208%.
+I don't know what caused the spike on 17 November. \$14M of volume on about \$226k
+of liquidity is a lot, and I'd like to check it against Meteora's own numbers for
+this pool. The 9 November volume was also low, so the rise from there looks
+bigger than it is. Counting from 10 November, volume is up about 208%.
 
 ## What I don't know yet
 - I only have a couple of weeks of data, so nothing here is much of a proper trend.
