@@ -1,0 +1,362 @@
+[
+  {
+    "name": "STONK / SOL",
+    "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+    "volume_24h": 10823106.505842,
+    "liquidity": 570644.6132
+  },
+  {
+    "name": "SOL / USDC",
+    "address": "HTvjzsfX3yU6BUodCjZ5vZkUrAxMDTrBs3CJaq43ashR",
+    "volume_24h": 6047229.82681847,
+    "liquidity": 160681.2666
+  },
+  {
+    "name": "ANT / USDC",
+    "address": "FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt",
+    "volume_24h": 28102303.7093839,
+    "liquidity": 285220.8206
+  },
+  {
+    "name": "cbBTC / SOL",
+    "address": "Hz1EtXTGaFEtAWRgRNpDMFV6vnSZtQUY9UqmdM6vfKSS",
+    "volume_24h": 8425454.72960893,
+    "liquidity": 124111.1926
+  },
+  {
+    "name": "SOL / USDC",
+    "address": "B9tz2whM54h5V4crRNRwEopJnmSHC5X1rirpVXdShcJT",
+    "volume_24h": 406020.79929112,
+    "liquidity": 1151.3292
+  },
+  {
+    "name": "SOL / USDC",
+    "address": "95zXFK4ZpEuZzkn9tVkyHqwQBs9Vi5mfW1678BekJLgZ",
+    "volume_24h": 458972.502461404,
+    "liquidity": 1853.4627
+  },
+  {
+    "name": "ANT / USDC",
+    "address": "3p56hq3LRGtzREyEqfr7RxTt9v4UHiTezY6YLpw4kM3E",
+    "volume_24h": 2979189.0578608,
+    "liquidity": 559507.2699
+  },
+  {
+    "name": "HYPE / SOL",
+    "address": "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8",
+    "volume_24h": 14767827.2170801,
+    "liquidity": 684880.2298
+  },
+  {
+    "name": "SOL / USDC",
+    "address": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
+    "volume_24h": 19582468.3650625,
+    "liquidity": 2367636.8937
+  },
+  {
+    "name": "MUSK / USDC",
+    "address": "GeUkx21Vc6yg63YZ1BdXY95ZATm9LeBYCgSN1uJ3o18S",
+    "volume_24h": 1484758.47401778,
+    "liquidity": 104339.1088
+  },
+  {
+    "name": "BRK.Bx / SOL",
+    "address": "9heAJ37E1MGBKUmSGXkXrj7N745RjFHB6ND2SeXnNVwC",
+    "volume_24h": 1110553.49191524,
+    "liquidity": 36149.1658
+  },
+  {
+    "name": "SOL / USDC",
+    "address": "3msVd34R5KxonDzyNSV5nT19UtUeJ2RF1NaQhvVPNLxL",
+    "volume_24h": 253312.476866999,
+    "liquidity": 10966.4669
+  },
+  {
+    "name": "FIGHT / USDC",
+    "address": "6XAex22fAkvjenHg89jHzrcMKZdCU1nZJjdr25jsUaaa",
+    "volume_24h": 965876.910998326,
+    "liquidity": 112268.5011
+  },
+  {
+    "name": "WBTC / SOL",
+    "address": "4kdxjt8pKEW4qV4ji4HANixwswDJw3Egn8L4x2BEWQqT",
+    "volume_24h": 944760.033136181,
+    "liquidity": 77619.1718
+  },
+  {
+    "name": "SPCX / SOL",
+    "address": "3h9GhSUzozu2eRQ9MCLCeHWYshywm4mqbzPtz2h1zGMF",
+    "volume_24h": 1663757.70684604,
+    "liquidity": 408188.8188
+  },
+  {
+    "name": "wXMR / SOL",
+    "address": "BFKBQT4yFZPtzyttHQayNmjDJYduvFaPXuytMgnaqexV",
+    "volume_24h": 626184.184425358,
+    "liquidity": 19632.3113
+  },
+  {
+    "name": "USDC / SOL",
+    "address": "GY9inD1bJ1P96N9fWZWV2v8UWgKK7ad38kSPyNwR2ZLt",
+    "volume_24h": 39579.523116398,
+    "liquidity": 987.0967
+  },
+  {
+    "name": "WBTC / USDC",
+    "address": "5NQTw1WqVEt6wP1LmohsrYDyJp2NDipdv6eULVNByXMb",
+    "volume_24h": 96674.3936332549,
+    "liquidity": 85550.5796
+  },
+  {
+    "name": "SOL / USDC",
+    "address": "H73R1rq7zb5zsihFfX8BntMdLbFKQL8PPPgSWwdyyJj4",
+    "volume_24h": 69410.4703406309,
+    "liquidity": 3579.5052
+  },
+  {
+    "name": "cbBTC / USDC",
+    "address": "7ubS3GccjhQY99AYNKXjNJqnXjaokEdfdV915xnCb96r",
+    "volume_24h": 6407214.44414176,
+    "liquidity": 744847.7505
+  },
+  {
+    "name": "cbBTC / SOL",
+    "address": "HDhWhQCBrSh9xNWmNtsTi86eWj3yCoEiaRodjgNydo1b",
+    "volume_24h": 3284598.13252337,
+    "liquidity": 157094.4248
+  },
+  {
+    "name": "ANT / SOL",
+    "address": "XcATqTyxC2JCT8mUqC1buEEiBWEpaBUPXg81ErnBvWD",
+    "volume_24h": 1402390.61576682,
+    "liquidity": 416089.3998
+  },
+  {
+    "name": "NVDAx / SOL",
+    "address": "7qqxVznunrtJKv4E9qvjJGnaLx4XbuNqKAY6WxwL9J8P",
+    "volume_24h": 820987.255605351,
+    "liquidity": 30443.9576
+  },
+  {
+    "name": "MET / SOL",
+    "address": "GYqytuXSiX3GaPuCkLMY4jeRR3mAtyAuQqhD32d45g5y",
+    "volume_24h": 400726.360212168,
+    "liquidity": 54993.1301
+  },
+  {
+    "name": "SKR / SOL",
+    "address": "BCv5Ggg5563AYfkrErdXok2hKfjgUNtQ1A4yKuNbTjQ9",
+    "volume_24h": 77231.909099691,
+    "liquidity": 9713.3388
+  },
+  {
+    "name": "CLOUD / USDC",
+    "address": "F1KKNyUCsQcZLRjwQ4abX6Ri8gDAQ46nHwSHFKA5sFQv",
+    "volume_24h": 1163725.13542996,
+    "liquidity": 406764.975
+  },
+  {
+    "name": "TRUMP / USDC",
+    "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+    "volume_24h": 4009038.16660834,
+    "liquidity": 3764449.9436
+  },
+  {
+    "name": "SI / SOL",
+    "address": "8uwFMFCUDi61rgT1e6bUuDEfaUcN6roSoL7qHkp2NtHk",
+    "volume_24h": 1030944.78443719,
+    "liquidity": 69753.5067
+  },
+  {
+    "name": "CARDS / SOL",
+    "address": "DLZhgwhLVCQWucBVSmY7QwKgcDCQaVvNwQ3DnAoatYzy",
+    "volume_24h": 1401024.61407851,
+    "liquidity": 248351.0062
+  },
+  {
+    "name": "NVDAx / USDC",
+    "address": "8Xx3VeN92DsZksHs2nXMiJUcR5JBofqmbXqacoeUTj2g",
+    "volume_24h": 781838.324561339,
+    "liquidity": 59536.776
+  },
+  {
+    "name": "cbBTC / SOL",
+    "address": "EcHE6uMMPGp4TzxqmYAi1XkXmpLHBdhMvG9P4SUrtWaR",
+    "volume_24h": 172345.499306562,
+    "liquidity": 438.0835
+  },
+  {
+    "name": "SOL / USDC",
+    "address": "8yb6CZ6aLUFoSqfk4CQ5MT84myFACAGrAngTxJNsue8S",
+    "volume_24h": 540245.46906707,
+    "liquidity": 98382.6588
+  },
+  {
+    "name": "Jellykit / SOL",
+    "address": "D7DPzy1DjHdHzMN57Kcu3WDu2zT37ffTUdmT7KxApRrA",
+    "volume_24h": 696663.446527905,
+    "liquidity": 7969.6975
+  },
+  {
+    "name": "SOL / USDT",
+    "address": "HULPH39ikTov5n4AKVCbrPTG1rStXCcsdvu7Q1QpuayK",
+    "volume_24h": 455262.143137902,
+    "liquidity": 94569.7682
+  },
+  {
+    "name": "TERMINUS / SOL",
+    "address": "83ZnpQF3hzQ6wY12dtUzgV5cPHrWgdwF4Yi33fQmhagi",
+    "volume_24h": 450042.710704223,
+    "liquidity": 6854.0829
+  },
+  {
+    "name": "BRK.Bx / SOL",
+    "address": "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
+    "volume_24h": 510880.506601278,
+    "liquidity": 43097.8134
+  },
+  {
+    "name": "Bonk / USDC",
+    "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+    "volume_24h": 573366.714813937,
+    "liquidity": 193530.5691
+  },
+  {
+    "name": "mihao / SOL",
+    "address": "92iqiEu5XADScMugFLSjaQUqS1uAKWeCsstNuJo35Cbs",
+    "volume_24h": 181249.2633772,
+    "liquidity": 17633.5379
+  },
+  {
+    "name": "SOL / USDC",
+    "address": "FbkX1h2YTs171cEMa4GrV7XbAiQt5zSmV2CjfYWxXJDP",
+    "volume_24h": 202194.477239056,
+    "liquidity": 28505.6883
+  },
+  {
+    "name": "SPCXx / USDC",
+    "address": "DJHsH1tkdo4LKgoxptBy61dQoyCTSB4hwRwvzVXSY77a",
+    "volume_24h": 434377.670399039,
+    "liquidity": 471.0082
+  },
+  {
+    "name": "SI / USDC",
+    "address": "AQeDM5qkQnr3Eq17k8ntLzSGLBjuooN45gufviUkWFmX",
+    "volume_24h": 303204.338667235,
+    "liquidity": 12451.4726
+  },
+  {
+    "name": "XAUt0 / USDT",
+    "address": "6QMHKtrN8f6aqDphoFFcbYWAm7m2KwXyfFFRDUiA9bum",
+    "volume_24h": 565002.644513068,
+    "liquidity": 156296.9709
+  },
+  {
+    "name": "SOL / USDC",
+    "address": "5zUTzHRdTtMe2rqTka2bbjYA7y7RMa4aC81azQ3Cmswu",
+    "volume_24h": 641257.704487413,
+    "liquidity": 1601.6521
+  },
+  {
+    "name": "PUMP / SOL",
+    "address": "2QDGj5BWMSNyEfmyDFx7eEvWWm4KujUPJ38Xdkntvxtd",
+    "volume_24h": 580919.409784995,
+    "liquidity": 241624.8869
+  },
+  {
+    "name": "PEPE / SOL",
+    "address": "HDojZeCdUee8nczxsc9MeiMKVF961HqEFeKEvHw74xVR",
+    "volume_24h": 401915.324757443,
+    "liquidity": 52917.7058
+  },
+  {
+    "name": "CTM / SOL",
+    "address": "JCLQiP7t1uxHiZHPotpUoVvPFFE48UxpkXHsVJJJvUrJ",
+    "volume_24h": 486537.798346579,
+    "liquidity": 1827344.7967
+  },
+  {
+    "name": "Warren / USDC",
+    "address": "7TgQvvB3TA84qJajmfQepSr8SAaBHtvgXnGc53hhsoQh",
+    "volume_24h": 41519.5461670951,
+    "liquidity": 2809.9455
+  },
+  {
+    "name": "ZEC / SOL",
+    "address": "FXjuAo6USj4wEwxDRvMxdv8uGpFKZAvS883zyenosGho",
+    "volume_24h": 31968.3747943873,
+    "liquidity": 3037.0697
+  },
+  {
+    "name": "CATE / SOL",
+    "address": "CcG3fyDZn6uXTV5p2TV9cceCA2YhE3bUMLeXGn6vZSNr",
+    "volume_24h": 183846.615984401,
+    "liquidity": 34865.726
+  },
+  {
+    "name": "ZEC / SOL",
+    "address": "ForWDAgkpGS5CnvDN8YBuEcDFtKtuhiu7CDm4bpn15TZ",
+    "volume_24h": 573320.410117562,
+    "liquidity": 95903.4803
+  },
+  {
+    "name": "SOL / USDC",
+    "address": "BGm1tav58oGcsQJehL9WXBFXF7D27vZsKefj4xJKD5Y",
+    "volume_24h": 7617431.43466471,
+    "liquidity": 2512880.8663
+  },
+  {
+    "name": "SOL / USDC",
+    "address": "CLM92hJx6CGNBqTifR6Lvcvs3BuFbGWw1U4zLHELzQFL",
+    "volume_24h": 482961.349582402,
+    "liquidity": 42336.3165
+  },
+  {
+    "name": "wNEAR / USDC",
+    "address": "FhdW3Y6Ea6hXKbkGkt5YSAVtDNd5qJ8USevMaPyEr45S",
+    "volume_24h": 2129766.79850434,
+    "liquidity": 950694.7805
+  },
+  {
+    "name": "ANTHRP / USDC",
+    "address": "2ZFSKYNYsgxmLDiKd9bFPh17fV7c9bdGkGYF8AEMhmpq",
+    "volume_24h": 402020.216554357,
+    "liquidity": 59063.3897
+  },
+  {
+    "name": "TTWO / SOL",
+    "address": "E8NTyKJzdaTHSftbkEZPHQ1a32s58z2bR5jZ7WxAFnWN",
+    "volume_24h": 117897.641651474,
+    "liquidity": 10844.661
+  },
+  {
+    "name": "USELESS / SOL",
+    "address": "8ztFxjFPfVUtEf4SLSapcFj8GW2dxyUA9no2bLPq7H7V",
+    "volume_24h": 1055876.47316587,
+    "liquidity": 260953.1228
+  },
+  {
+    "name": "USD1 / SOL",
+    "address": "4zQTE5nVDtykQavfRh2u5Fy6c9G2mzvX5n1qqAzAoswM",
+    "volume_24h": 19103.0587524351,
+    "liquidity": 1359.002
+  },
+  {
+    "name": "HYPE / USDC",
+    "address": "6F4rVnmVc1A2QDqpHn5cpQZfXugapFbGZTXEyaakpvVQ",
+    "volume_24h": 420120.722928776,
+    "liquidity": 81909.5019
+  },
+  {
+    "name": "WETH / SOL",
+    "address": "3potGhhaNyzvCNq1CGh2wLbZLLMjpdPtG1Hpj8q2DDVR",
+    "volume_24h": 541855.805468331,
+    "liquidity": 71594.1517
+  },
+  {
+    "name": "WBTC / USDC",
+    "address": "3fUj4dDSwgpJuzriE32KsgmGGowKNZpnt7T9AD1noZrV",
+    "volume_24h": 59402.5333752731,
+    "liquidity": 34636.2777
+  }
+]
